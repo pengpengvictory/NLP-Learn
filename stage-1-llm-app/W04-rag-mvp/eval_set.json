@@ -1,0 +1,7 @@
+[
+  {
+    "question": "示例问题：把这个换成你的真实问题",
+    "expected_keywords": ["关键词1", "关键词2"],
+    "must_cite": "your-doc.pdf"
+  }
+]
